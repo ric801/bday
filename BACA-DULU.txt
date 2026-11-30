@@ -1,0 +1,4 @@
+Taruh foto di sini:
+utama.jpg  -> foto bingkai oval di halaman depan
+1.jpg sampai 5.jpg -> foto polaroid
+(Kalau file tidak ada, halaman tetap jalan dengan kotak "tap to add photo")
