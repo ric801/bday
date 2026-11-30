@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Little Surprise for You</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="flower" viewBox="0 0 64 64"><g fill="#f08aa6" stroke="#c9577a" stroke-width="1.5"><ellipse cx="32" cy="14" rx="11" ry="14"/><ellipse cx="32" cy="14" rx="11" ry="14" transform="rotate(72 32 32)"/><ellipse cx="32" cy="14" rx="11" ry="14" transform="rotate(144 32 32)"/><ellipse cx="32" cy="14" rx="11" ry="14" transform="rotate(216 32 32)"/><ellipse cx="32" cy="14" rx="11" ry="14" transform="rotate(288 32 32)"/></g><circle cx="32" cy="32" r="6" fill="#f7e3a1"/></symbol>
+<symbol id="envelope" viewBox="0 0 210 150"><rect x="6" y="40" width="198" height="104" rx="8" fill="#e98fb0"/><rect x="38" y="14" width="130" height="80" fill="#fbeee8" transform="rotate(-4 100 54)"/><text x="104" y="52" font-family="Caveat,cursive" font-size="20" fill="#9c3d5e" text-anchor="middle" transform="rotate(-4 100 54)">A little matcha</text><text x="132" y="78" font-family="Caveat,cursive" font-size="12" fill="#9c3d5e" transform="rotate(-4 100 54)">with love</text><path d="M6 48 L105 112 L204 48 V140 a8 8 0 0 1-8 8 H14 a8 8 0 0 1-8-8z" fill="#f4a9c4"/><path d="M6 48 L105 112 L204 48" fill="none" stroke="#d4739a" stroke-width="2"/><use href="#flower" x="82" y="86" width="34" height="34"/><path d="M130 112c14-14 28-14 38-26-4 14-18 26-38 26z" fill="#6b7a44"/></symbol>
+</defs></svg>
+
+<!-- pin lock -->
+<div id="lock"><div class="pad" id="pad">
+  <svg width="30" height="30"><use href="#flower"/></svg>
+  <h2>For You, My Favorite Person</h2><p>Enter our secret code <span id="hint">♡</span></p>
+  <div class="pdots" id="pdots"></div>
+  <div class="keys" id="keys"></div>
+</div></div>
+
+<!-- 0 intro -->
+<section class="scene on" id="s0">
+  <svg class="env"><use href="#envelope"/></svg>
+  <div class="eyebrow">Strawberry Matcha Birthday</div>
+  <h1>A Little Surprise <em class="script" style="color:var(--pink)">for You</em></h1>
+  <p>Something sweet, made especially for you.</p>
+  <button class="btn pink" data-go="1">Open Your Surprise <svg width="12" height="12"><use href="#heart"/></svg></button>
+</section>
+
+<!-- 1 hero -->
+<section class="scene" id="s1">
+  <div class="hero-t">
+    <div class="eyebrow">Today is your special day</div>
+    <h1>Happy Birthday!</h1><span class="script">My Favorite Person</span>
+    <p>You make the world a little sweeter.</p>
+    <button class="btn" data-go="2">Let’s Make Something Sweet <svg width="12" height="12"><use href="#heart"/></svg></button>
+  </div>
+  <label class="frame" title="Tap to add a photo">
+    <div class="scallop"></div>
+    <div class="ring"><div class="ph" data-photo>Tap to add<br>your photo</div></div>
+    <svg class="flower" style="right:-14px;top:6%;width:80px;height:80px"><use href="#flower"/></svg>
+    <svg class="flower" style="left:-10px;bottom:-6px;transform:rotate(-30deg)"><use href="#flower"/></svg>
+    <input type="file" accept="image/*" hidden>
+  </label>
+</section>
+
+<!-- 2 matcha -->
+<section class="scene" id="s2">
+  <svg class="cup" viewBox="0 0 190 250">
+    <defs><clipPath id="glass"><path d="M30 60 H160 L150 225 Q148 238 135 238 H55 Q42 238 40 225Z"/></clipPath></defs>
+    <ellipse cx="95" cy="244" rx="62" ry="5" fill="#0002"/>
+    <rect id="straw" x="104" y="0" width="7" height="150" rx="3" fill="#e8708f" transform="rotate(8 107 100)" opacity="0"/>
+    <g clip-path="url(#glass)">
+      
+      <rect id="l-milk" x="20" y="240" width="150" height="0" fill="#f6e3d3"/>
+      <rect id="l-mat" x="20" y="240" width="150" height="0" fill="#8aa05a"/>
+      <g id="ice" opacity="0" fill="#fff" fill-opacity=".55" stroke="#fff"><rect x="52" y="86" width="30" height="30" rx="6"/><rect x="98" y="96" width="30" height="30" rx="6"/><rect x="74" y="130" width="28" height="28" rx="6"/></g>
+    </g>
+    <path d="M30 60 H160 L150 225 Q148 238 135 238 H55 Q42 238 40 225Z" fill="#fff" fill-opacity=".18" stroke="#fff" stroke-width="3"/>
+    <rect x="46" y="150" width="98" height="32" rx="8" fill="#fbf3ea" stroke="#d9a9b5"/><text x="95" y="171" text-anchor="middle" font-family="Caveat,cursive" font-size="15" fill="#5a3a40">Made with Love</text>
+    <g id="top" opacity="0"><use href="#flower" x="54" y="34" width="32" height="32"/><path d="M130 40a6 6 0 0 1 10 0 6 6 0 0 1-5 9 6 6 0 0 1-5-9z" fill="#f8a" stroke="#d66"/></g>
+  </svg>
+  <div class="mk" id="mk">
+    <h2>Let’s Make Your Birthday Matcha!</h2>
+    <p>A little matcha, a little milk, and a whole lot of love.</p>
+    <div class="steps" id="steps"></div>
+    <div class="bar"><i><b id="pb"></b></i><span id="pt">0/4</span></div>
+    <button class="btn" id="brew">Add the Ice</button>
+    <div class="ready">
+      <span class="script">Your birthday matcha is ready!</span>
+      <p>Made with love, especially for you.</p>
+      <button class="btn" data-go="3">See Our Sweet Memories <svg width="12" height="12"><use href="#heart"/></svg></button><br>
+      <button class="link" id="again">Make Again</button>
+    </div>
+  </div>
+</section>
+
+<!-- 3 memories -->
+<section class="scene" id="s3">
+  <h2>Little Moments,<em>Sweet Memories</em></h2>
+  <div class="polaroid" id="pol"><div class="tape"></div>
+    <label class="pic" id="pic">Tap to add a photo<input type="file" accept="image/*" hidden></label>
+    <div class="cap" id="cap"></div>
+    <svg class="sticker" viewBox="0 0 64 64" id="stk"><use href="#flower"/></svg>
+  </div>
+  <div class="nav"><button id="prev">‹</button><span id="cnt">1 / 5</span><button id="next">›</button></div>
+  <button class="btn" data-go="4">Open Your Birthday Letter <svg width="12" height="12"><use href="#heart"/></svg></button>
+</section>
+
+<!-- 4 letter -->
+<section class="scene" id="s4">
+  <h2>One Last Thing…</h2>
+  <svg width="170" height="120" class="env" style="margin:6px 0 12px"><use href="#envelope"/></svg>
+  <button class="btn pink" id="openLetter">Open My Letter <svg width="12" height="12"><use href="#heart"/></svg></button>
+  <div class="letter" id="letter">
+    <svg style="position:absolute;right:-14px;top:-14px;width:46px;height:46px"><use href="#flower"/></svg>
+    <h3>Happy Birthday, my favorite person!</h3>
+    <p>Aku harap di hari spesial ini kamu selalu bahagia, rezeki selalu lancarr, dan banyak hal yg membuat kamu tertawa dan tersenyum.
+</p>
+    <p>Aku buat ini dengan tema matcha karna minuman favorit kmu adalah matcha, aku berharap kamu menyukai karya buatan aku ini yaa, makasi juga kamu udah peduli sama aku, sayang sama aku dan maaf yaa kalau aku buat kamu marah terus</p>
+    <p>Aku bangga sama kamu dan sayang sama kamu olaa, semoga kita bisa ketemu secepatnya yaaa
+i love u.</p>
+    
+    <div class="sig">R</div>
+    <button class="btn" data-go="5">One Last Birthday Wish <svg width="12" height="12"><use href="#heart"/></svg></button>
+  </div>
+</section>
+
+<!-- 5 final -->
+<section class="scene" id="s5">
+  <div class="card">
+    <div class="hearts"><svg width="22" height="22" style="color:var(--rose)"><use href="#heart"/></svg><span style="font-size:54px">💐</span><svg width="22" height="22" style="color:var(--rose)"><use href="#heart"/></svg></div>
+    <h1>Happy Birthday!</h1><span class="script">My Favorite Person</span>
+    <p>May this year bring you as much joy as you bring to everyone around you Olaaa.</p>
+    <span class="script" style="font-size:22px;margin-bottom:14px">You’re my favorite blend. ♡</span>
+    <button class="btn" id="replay">Replay the Surprise <svg width="12" height="12"><use href="#heart"/></svg></button>
+  </div>
+</section>
+
+<div id="fx"></div>
+<audio id="bgm" src="lagu.mp3" loop></audio>
+<button id="mus" aria-label="Pause animations">❚❚</button>
+
+<script src="script.js"></script>
+</body>
+</html>
